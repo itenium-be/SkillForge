@@ -6,9 +6,11 @@ using Itenium.Forge.Security.OpenIddict;
 using Itenium.Forge.Settings;
 using Itenium.Forge.Swagger;
 using Itenium.SkillForge.Data;
+using Itenium.SkillForge.Data.Mongo;
 using Itenium.SkillForge.Services;
 using Itenium.SkillForge.WebApi;
 using Microsoft.EntityFrameworkCore;
+using MongoDB.Driver;
 using Serilog;
 
 Log.Logger = LoggingExtensions.CreateBootstrapLogger();
@@ -23,6 +25,10 @@ try
     builder.AddForgeOpenIddict<AppDbContext>(options => options.UseNpgsql(connectionString));
 
     builder.Services.AddScoped<ISkillForgeUser, SkillForgeUser>();
+
+    builder.Services.AddSingleton<IMongoClient>(_ => new MongoClient(settings.MongoDb.ConnectionString));
+    builder.Services.AddSingleton(settings.MongoDb);
+    builder.Services.AddScoped<IGridConfigStore, GridConfigStore>();
 
     builder.AddForgeControllers();
     builder.AddForgeSwagger();

@@ -8,7 +8,6 @@
   "nav": {
     "navigation": "Navigation",
     "dashboard": "Dashboard",
-    "courses": "Courses",
     "learners": "Learners",
     "settings": "Settings",
     "signOut": "Sign Out",
@@ -29,7 +28,6 @@
     "teamMembers": "Members",
     "teamProgress": "Progress",
     "assignments": "Assignments",
-    "coursesSection": "Courses",
     "administration": "Administration",
     "reports": "Reports",
     "usage": "Usage",
@@ -56,24 +54,7 @@
   "dashboard": {
     "title": "Dashboard",
     "welcome": "Welcome to Itenium SkillForge",
-    "totalCourses": "Total Courses",
-    "activeLearners": "Active Learners",
-    "completedCourses": "Completed Courses"
-  },
-  "courses": {
-    "title": "Courses",
-    "name": "Name",
-    "description": "Description",
-    "category": "Category",
-    "level": "Level",
-    "status": "Status",
-    "active": "Active",
-    "inactive": "Inactive",
-    "actions": "Actions",
-    "addCourse": "Add Course",
-    "editCourse": "Edit Course",
-    "deleteCourse": "Delete Course",
-    "noCourses": "No courses found"
+    "activeLearners": "Active Learners"
   },
   "learners": {
     "title": "Learners",
@@ -81,6 +62,33 @@
     "email": "Email",
     "progress": "Progress",
     "noLearners": "No learners found"
+  },
+  "users": {
+    "title": "Users",
+    "addUser": "Add user",
+    "editUser": "Edit user",
+    "addUserDescription": "Create a new user account.",
+    "editUserDescription": "Update this user's details.",
+    "username": "Username",
+    "usernameRequired": "Username is required",
+    "email": "Email",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Enter a valid email address",
+    "firstName": "First name",
+    "firstNameRequired": "First name is required",
+    "lastName": "Last name",
+    "lastNameRequired": "Last name is required",
+    "password": "Password",
+    "passwordMinLength": "Password must be at least 16 characters",
+    "roles": "Roles",
+    "teams": "Teams",
+    "actions": "Actions",
+    "search": "Search users",
+    "noUsers": "No users found",
+    "save": "Save",
+    "cancel": "Cancel",
+    "userCreated": "User created",
+    "userUpdated": "User updated"
   },
   "settings": {
     "title": "Settings",
@@ -108,5 +116,11 @@
   "errors": {
     "sessionExpired": "Session expired!",
     "internalServerError": "Internal Server Error!"
+  },
+  "dataGrid": {
+    "columns": "Columns",
+    "toggleColumns": "Toggle columns",
+    "pageSize": "Rows per page",
+    "pageOf": "Page {{current}} of {{total}}"
   }
 }

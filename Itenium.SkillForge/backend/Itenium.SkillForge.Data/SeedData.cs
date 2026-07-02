@@ -16,7 +16,6 @@ public static class SeedData
         var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
 
         await SeedTeams(db);
-        await SeedCourses(db);
         await app.SeedTestUsers();
     }
 
@@ -29,19 +28,6 @@ public static class SeedData
                 new TeamEntity { Id = 2, Name = ".NET" },
                 new TeamEntity { Id = 3, Name = "PO & Analysis" },
                 new TeamEntity { Id = 4, Name = "QA" });
-            await db.SaveChangesAsync();
-        }
-    }
-
-    private static async Task SeedCourses(AppDbContext db)
-    {
-        if (!await db.Courses.AnyAsync())
-        {
-            db.Courses.AddRange(
-                new CourseEntity { Id = 1, Name = "Introduction to Programming", Description = "Learn the basics of programming", Category = "Development", Level = "Beginner" },
-                new CourseEntity { Id = 2, Name = "Advanced C#", Description = "Master C# programming language", Category = "Development", Level = "Advanced" },
-                new CourseEntity { Id = 3, Name = "Cloud Architecture", Description = "Design scalable cloud solutions", Category = "Architecture", Level = "Intermediate" },
-                new CourseEntity { Id = 4, Name = "Agile Project Management", Description = "Learn agile methodologies", Category = "Management", Level = "Beginner" });
             await db.SaveChangesAsync();
         }
     }

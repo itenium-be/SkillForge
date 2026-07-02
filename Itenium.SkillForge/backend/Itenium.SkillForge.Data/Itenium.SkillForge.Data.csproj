@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <PackageReference Include="Itenium.Forge.Security.OpenIddict" />
+    <PackageReference Include="MongoDB.Driver" />
     <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
   </ItemGroup>
 

@@ -241,9 +241,6 @@ export function Layout() {
     { path: '/team/assignments', icon: ClipboardList, label: t('nav.assignments') },
   ];
 
-  // Courses management - shown for managers
-  const coursesNavItems = [{ path: '/courses', icon: BookOpen, label: t('nav.courses') }];
-
   // Administration - shown for backoffice
   const adminNavItems = [
     { path: '/admin/users', icon: Users, label: t('nav.users') },
@@ -328,27 +325,6 @@ export function Layout() {
               <SidebarGroupContent>
                 <SidebarMenu>
                   {teamNavItems.map((item) => (
-                    <SidebarMenuItem key={item.path}>
-                      <SidebarMenuButton asChild>
-                        <Link to={item.path} activeProps={{ className: 'bg-accent' }}>
-                          <item.icon className="size-4" />
-                          <span>{item.label}</span>
-                        </Link>
-                      </SidebarMenuButton>
-                    </SidebarMenuItem>
-                  ))}
-                </SidebarMenu>
-              </SidebarGroupContent>
-            </SidebarGroup>
-          )}
-
-          {/* Courses management - shown for managers (not learners) */}
-          {mode === 'manager' && !isLearnerOnly && (
-            <SidebarGroup>
-              <SidebarGroupLabel>{t('nav.coursesSection')}</SidebarGroupLabel>
-              <SidebarGroupContent>
-                <SidebarMenu>
-                  {coursesNavItems.map((item) => (
                     <SidebarMenuItem key={item.path}>
                       <SidebarMenuButton asChild>
                         <Link to={item.path} activeProps={{ className: 'bg-accent' }}>

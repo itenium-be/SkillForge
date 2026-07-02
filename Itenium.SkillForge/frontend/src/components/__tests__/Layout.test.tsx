@@ -187,7 +187,7 @@ describe('Layout', () => {
       expect(screen.queryByText('nav.reports')).not.toBeInTheDocument();
     });
 
-    it('shows Team and Courses sections in manager mode', () => {
+    it('shows Team section in manager mode', () => {
       setupStores({
         isBackOffice: true,
         mode: 'manager',
@@ -200,17 +200,13 @@ describe('Layout', () => {
       expect(screen.getByText('nav.teamMembers')).toBeInTheDocument();
       expect(screen.getByText('nav.teamProgress')).toBeInTheDocument();
       expect(screen.getByText('nav.assignments')).toBeInTheDocument();
-
-      expect(screen.getByText('nav.coursesSection')).toBeInTheDocument();
-      expect(screen.getByText('nav.courses')).toBeInTheDocument();
     });
 
-    it('hides Team and Courses sections for learner-only users', () => {
+    it('hides Team section for learner-only users', () => {
       setupStores({ isBackOffice: false, teams: [] });
       render(<Layout />);
 
       expect(screen.queryByText('nav.team')).not.toBeInTheDocument();
-      expect(screen.queryByText('nav.coursesSection')).not.toBeInTheDocument();
     });
   });
 

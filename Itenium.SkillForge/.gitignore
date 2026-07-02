@@ -22,6 +22,9 @@ dist/
 *.db-journal
 skillforge.db-*
 
+# NuGet credentials
+backend/nuget.config
+
 # Environment
 .env
 .env.local

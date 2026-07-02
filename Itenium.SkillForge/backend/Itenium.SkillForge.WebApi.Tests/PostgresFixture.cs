@@ -16,8 +16,7 @@ public class PostgresFixture
     [OneTimeSetUp]
     public async Task OneTimeSetUp()
     {
-        _container = new PostgreSqlBuilder()
-            .WithImage("postgres:17")
+        _container = new PostgreSqlBuilder("postgres:17")
             .Build();
 
         await _container.StartAsync();

@@ -6,6 +6,6 @@ namespace Itenium.SkillForge.Services;
 /// </summary>
 public enum Capability
 {
-    ReadCourse,
-    ManageCourse,
+    ReadUser,
+    ManageUser,
 }

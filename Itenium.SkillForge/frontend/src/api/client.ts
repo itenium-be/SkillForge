@@ -3,7 +3,7 @@ import { useAuthStore } from '../stores';
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
 
-const api = axios.create({
+export const api = axios.create({
   baseURL: API_BASE_URL,
 });
 
@@ -57,18 +57,5 @@ interface Team {
 
 export async function fetchUserTeams(): Promise<Team[]> {
   const response = await api.get<Team[]>('/api/team');
-  return response.data;
-}
-
-interface Course {
-  id: number;
-  name: string;
-  description: string | null;
-  category: string | null;
-  level: string | null;
-}
-
-export async function fetchCourses(): Promise<Course[]> {
-  const response = await api.get<Course[]>('/api/course');
   return response.data;
 }

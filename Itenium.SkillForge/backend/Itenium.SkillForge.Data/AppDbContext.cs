@@ -13,8 +13,6 @@ public class AppDbContext : ForgeIdentityDbContext
 
     public DbSet<TeamEntity> Teams => Set<TeamEntity>();
 
-    public DbSet<CourseEntity> Courses => Set<CourseEntity>();
-
     protected override void OnModelCreating(ModelBuilder builder)
     {
         base.OnModelCreating(builder);

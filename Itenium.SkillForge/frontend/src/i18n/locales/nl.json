@@ -8,7 +8,6 @@
   "nav": {
     "navigation": "Navigatie",
     "dashboard": "Dashboard",
-    "courses": "Cursussen",
     "learners": "Leerlingen",
     "settings": "Instellingen",
     "signOut": "Uitloggen",
@@ -29,7 +28,6 @@
     "teamMembers": "Leden",
     "teamProgress": "Voortgang",
     "assignments": "Toewijzingen",
-    "coursesSection": "Cursussen",
     "administration": "Administratie",
     "reports": "Rapporten",
     "usage": "Gebruik",
@@ -56,24 +54,7 @@
   "dashboard": {
     "title": "Dashboard",
     "welcome": "Welkom bij Itenium SkillForge",
-    "totalCourses": "Totaal Cursussen",
-    "activeLearners": "Actieve Leerlingen",
-    "completedCourses": "Voltooide Cursussen"
-  },
-  "courses": {
-    "title": "Cursussen",
-    "name": "Naam",
-    "description": "Beschrijving",
-    "category": "Categorie",
-    "level": "Niveau",
-    "status": "Status",
-    "active": "Actief",
-    "inactive": "Inactief",
-    "actions": "Acties",
-    "addCourse": "Cursus Toevoegen",
-    "editCourse": "Cursus Bewerken",
-    "deleteCourse": "Cursus Verwijderen",
-    "noCourses": "Geen cursussen gevonden"
+    "activeLearners": "Actieve Leerlingen"
   },
   "learners": {
     "title": "Leerlingen",
@@ -81,6 +62,33 @@
     "email": "E-mail",
     "progress": "Voortgang",
     "noLearners": "Geen leerlingen gevonden"
+  },
+  "users": {
+    "title": "Gebruikers",
+    "addUser": "Gebruiker toevoegen",
+    "editUser": "Gebruiker bewerken",
+    "addUserDescription": "Maak een nieuw gebruikersaccount aan.",
+    "editUserDescription": "Werk de gegevens van deze gebruiker bij.",
+    "username": "Gebruikersnaam",
+    "usernameRequired": "Gebruikersnaam is verplicht",
+    "email": "E-mail",
+    "emailRequired": "E-mail is verplicht",
+    "emailInvalid": "Voer een geldig e-mailadres in",
+    "firstName": "Voornaam",
+    "firstNameRequired": "Voornaam is verplicht",
+    "lastName": "Achternaam",
+    "lastNameRequired": "Achternaam is verplicht",
+    "password": "Wachtwoord",
+    "passwordMinLength": "Wachtwoord moet minstens 16 tekens lang zijn",
+    "roles": "Rollen",
+    "teams": "Teams",
+    "actions": "Acties",
+    "search": "Gebruikers zoeken",
+    "noUsers": "Geen gebruikers gevonden",
+    "save": "Opslaan",
+    "cancel": "Annuleren",
+    "userCreated": "Gebruiker aangemaakt",
+    "userUpdated": "Gebruiker bijgewerkt"
   },
   "settings": {
     "title": "Instellingen",
@@ -108,5 +116,11 @@
   "errors": {
     "sessionExpired": "Sessie verlopen!",
     "internalServerError": "Interne serverfout!"
+  },
+  "dataGrid": {
+    "columns": "Kolommen",
+    "toggleColumns": "Kolommen wisselen",
+    "pageSize": "Rijen per pagina",
+    "pageOf": "Pagina {{current}} van {{total}}"
   }
 }
